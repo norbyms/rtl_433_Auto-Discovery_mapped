@@ -1,0 +1,13 @@
+# Synthetisches Testgerät / Synthetic test device
+device_classes:
+  example_indoor:
+    models: [LaCrosse-TX29IT]
+    expire_after: 300
+devices:
+  - topic: rtl433_example/example/events
+    model: LaCrosse-TX29IT
+    id: 12
+    mode: map
+    device_class: example_indoor
+    device_id: example_room
+    name: Example room

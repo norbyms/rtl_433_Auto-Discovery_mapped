@@ -1,0 +1,13 @@
+# Ein isolierter Testbroker. Im Supervisor für den Standardfall Datei weglassen.
+# One isolated test broker. Omit this file for the normal Supervisor setup.
+mqtt:
+  source:
+    host: broker.example.invalid
+    port: 1883
+    subscriptions: [rtl433_example/+/events]
+    # username_env: MQTT_USERNAME
+    # password_env: MQTT_PASSWORD
+  destination:
+    discovery_prefix: homeassistant
+    state_prefix: rtl433_example_mapped
+  default_expire_after: 3600

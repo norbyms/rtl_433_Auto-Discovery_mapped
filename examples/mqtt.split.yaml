@@ -1,0 +1,25 @@
+# Getrennte Broker mit TLS und extern gesetzten Zugangsdaten.
+# Separate brokers with TLS and externally supplied credentials.
+mqtt:
+  source:
+    host: source.example.invalid
+    port: 8883
+    client_id: rtl433-example-source
+    username_env: RTL433_SOURCE_USER
+    password_env: RTL433_SOURCE_PASSWORD
+    subscriptions: [rtl433_example/+/events]
+    tls:
+      enabled: true
+      # ca_file: /config/certs/source-ca.pem
+  destination:
+    host: destination.example.invalid
+    port: 8883
+    client_id: rtl433-example-destination
+    username_env: RTL433_DESTINATION_USER
+    password_env: RTL433_DESTINATION_PASSWORD
+    tls:
+      enabled: true
+      # ca_file: /config/certs/destination-ca.pem
+    discovery_prefix: homeassistant
+    state_prefix: rtl433_example_mapped
+  default_expire_after: 3600
