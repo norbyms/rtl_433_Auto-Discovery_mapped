@@ -14,6 +14,8 @@ In a busy area, there is another problem. The antenna also picks up nearby signa
 
 **RTL433 Auto Discovery Mapped** extends **rtl_433 MQTT Auto Discovery** for Home Assistant. Your receiver keeps sending the same radio data. The mapper builds an inventory so you can see which model and radio ID were heard and when they last sent a reading. Your rules decide which devices are discovered in Home Assistant.
 
+This project is derived from [pbkhrv's rtl_433 MQTT Auto Discovery add-on](https://github.com/pbkhrv/rtl_433-hass-addons/tree/main/rtl_433_mqtt_autodiscovery) and includes modified discovery code from [rtl_433](https://github.com/merbanan/rtl_433). See [upstream and licensing](docs/UPSTREAM.md) for the source versions and license details.
+
 ![The mapper gives the fridge a stable identity, keeps the weather station as it was, and inventories an unfamiliar sensor without creating an entity.](diagrams/02-mapper-en.drawio.svg)
 
 | Rule | When to use it | What appears in Home Assistant |

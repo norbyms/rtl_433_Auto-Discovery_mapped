@@ -14,6 +14,8 @@ In einer belebten Umgebung kommt ein zweites Problem dazu. Die Antenne empfängt
 
 Der **RTL433 Auto Discovery Mapped** ist eine Erweiterung von **rtl_433 MQTT Auto Discovery** für Home Assistant. Dein Empfänger liefert weiter dieselben Funkdaten. Der Mapper führt daraus ein Inventar: Dort siehst du, welches Modell mit welcher Funk-ID empfangen wurde und wann es zuletzt gesendet hat. Erst deine Regeln entscheiden, welche Geräte Home Assistant über Discovery anlegt.
 
+Dieses Projekt ist vom [rtl_433 MQTT Auto Discovery Add-on von pbkhrv](https://github.com/pbkhrv/rtl_433-hass-addons/tree/main/rtl_433_mqtt_autodiscovery) abgeleitet und enthält angepassten Discovery-Code aus [rtl_433](https://github.com/merbanan/rtl_433). Die verwendeten Quellstände und Lizenzangaben stehen unter [Upstream und Lizenzen](docs/UPSTREAM.md).
+
 ![Der Mapper ordnet den Kühlschrank einer festen Messstelle zu, behält die Wetterstation bei und erfasst den unbekannten Sensor nur im Inventar.](diagrams/02-mapper-de.drawio.svg)
 
 | Regel | Wann du sie verwendest | Was in Home Assistant ankommt |
